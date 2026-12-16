@@ -1,4 +1,4 @@
-<img width="524" height="550" alt="image" src="https://github.com/user-attachments/assets/98ec4825-a2e8-44a2-836d-9c49248a9c03" /># Ex11 Convert HashSet to ArrayList in Java
+# Ex11 Convert HashSet to ArrayList in Java
 ## DATE: 09-10-2026
 ## AIM:
 To convert a collection of distinct integers stored in a HashSet into an ArrayList and display its contents.
